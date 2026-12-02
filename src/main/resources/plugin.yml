@@ -1,0 +1,5 @@
+name: AntiGhostTotem
+version: 1.0.0
+main: dev.antighosttotem.AntiGhostTotem
+api-version: "1.21"
+description: Prevents totem desync / ghost totems.
